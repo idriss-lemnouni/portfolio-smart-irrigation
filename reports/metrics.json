@@ -1,0 +1,56 @@
+{
+  "events": 1488,
+  "horizon_hours": 3,
+  "selected_model": "Ridge",
+  "splits": {
+    "train": 906,
+    "validation": 186,
+    "test": 330
+  },
+  "test_scores": [
+    {
+      "station": "2036",
+      "model": "Persistence",
+      "n": 165,
+      "mae": 0.4563636363636361
+    },
+    {
+      "station": "2049",
+      "model": "Persistence",
+      "n": 165,
+      "mae": 0.43636363636363634
+    },
+    {
+      "station": "2036",
+      "model": "Ridge",
+      "n": 165,
+      "mae": 0.34480409041320004
+    },
+    {
+      "station": "2049",
+      "model": "Ridge",
+      "n": 165,
+      "mae": 0.49391758066304736
+    },
+    {
+      "station": "2036",
+      "model": "Boosting",
+      "n": 165,
+      "mae": 0.45856872123184034
+    },
+    {
+      "station": "2049",
+      "model": "Boosting",
+      "n": 165,
+      "mae": 1.110272851821118
+    }
+  ],
+  "flag_threshold_pct_point": {
+    "2036": 2.001672106395916,
+    "2049": 0.48884979775226445
+  },
+  "flagged": {
+    "2036": 6,
+    "2049": 28
+  }
+}

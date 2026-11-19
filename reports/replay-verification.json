@@ -1,0 +1,17 @@
+{
+  "daily_sha256": "3a6ea91ccad5323fd98222aaedcd39239f627e5854c3b10783e9c2a49d9be56a",
+  "second": {
+    "received": 2976,
+    "valid": 2976,
+    "database_rows": 1488,
+    "daily_groups": 62,
+    "p95_seconds": 17.282
+  },
+  "first": {
+    "received": 1488,
+    "valid": 1488,
+    "database_rows": 1488,
+    "daily_groups": 62,
+    "p95_seconds": 17.285
+  }
+}

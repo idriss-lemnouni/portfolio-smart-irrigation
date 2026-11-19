@@ -1,0 +1,58 @@
+[
+  {
+    "triplet": "2049:MD:SCAN",
+    "format": "USDA NWCC hourly csv",
+    "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/hourly/2049%3AMD%3ASCAN%7Cid%3D%22%22%7Cname/2024-05-01,2024-05-31/stationId%2Cname%2CSMS%3A-4%3Avalue%2CTOBS%3A%3Avalue%2CRHUM%3A%3Avalue%2CPRCP%3A%3Avalue",
+    "sha256": "bd684f054ca5b7971d6a1e1d18a86c2aeb940c443b148ed698cf9f667d27575e",
+    "rows": 744,
+    "nonempty_soil_moisture_rows": 744,
+    "columns": [
+      "Date",
+      "Station Id",
+      "Station Name",
+      "Soil Moisture Percent -4in (pct)",
+      "Air Temperature Observed (degF)",
+      "Relative Humidity (pct)",
+      "Precipitation Increment (in)"
+    ],
+    "timestamp_first": "2024-05-01 00:00",
+    "timestamp_last": "2024-05-31 23:00",
+    "nonnull_by_column": {
+      "Date": 744,
+      "Station Id": 744,
+      "Station Name": 744,
+      "Soil Moisture Percent -4in (pct)": 744,
+      "Air Temperature Observed (degF)": 744,
+      "Relative Humidity (pct)": 744,
+      "Precipitation Increment (in)": 744
+    }
+  },
+  {
+    "triplet": "2036:PA:SCAN",
+    "format": "USDA NWCC hourly csv",
+    "url": "https://wcc.sc.egov.usda.gov/reportGenerator/view_csv/customSingleStationReport/hourly/2036%3APA%3ASCAN%7Cid%3D%22%22%7Cname/2024-05-01,2024-05-31/stationId%2Cname%2CSMS%3A-4%3Avalue%2CTOBS%3A%3Avalue%2CRHUM%3A%3Avalue%2CPRCP%3A%3Avalue",
+    "sha256": "51f8d4efc46f6254e0bd6ac055c9938fe6f5778991f112edf82a189d6707db20",
+    "rows": 744,
+    "nonempty_soil_moisture_rows": 744,
+    "columns": [
+      "Date",
+      "Station Id",
+      "Station Name",
+      "Soil Moisture Percent -4in (pct)",
+      "Air Temperature Observed (degF)",
+      "Relative Humidity (pct)",
+      "Precipitation Increment (in)"
+    ],
+    "timestamp_first": "2024-05-01 00:00",
+    "timestamp_last": "2024-05-31 23:00",
+    "nonnull_by_column": {
+      "Date": 744,
+      "Station Id": 744,
+      "Station Name": 744,
+      "Soil Moisture Percent -4in (pct)": 744,
+      "Air Temperature Observed (degF)": 744,
+      "Relative Humidity (pct)": 744,
+      "Precipitation Increment (in)": 744
+    }
+  }
+]
